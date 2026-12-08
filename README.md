@@ -161,6 +161,39 @@ The full step-by-step Claude follows is also written into `SKILL.md`, under
 
 ---
 
+## Using this without Claude Code
+
+Only step 3 above — judgment, i.e. reading code and deciding what's
+fulfilled/missing — needs an AI. `scan_codebase.py` and `generate_report.py`
+are plain Python and don't call Claude or any API; they run the same way
+with or without it.
+
+**With a different AI assistant (ChatGPT, Gemini, Copilot, Cursor, a local
+LLM, ...):** paste the contents of `SKILL.md` and the files under
+`references/` into that tool's system prompt, custom instructions, or
+rules file (e.g. Cursor's `.cursor/rules/`, a Codex `AGENTS.md`). Then ask
+it to do the same job — review the code against the checklist and fill
+`scripts/review_template.json`. Run the scan and render steps yourself from
+a terminal exactly as above; they don't care what produced the review.
+
+**With no AI at all:** a human reviewer reads the checklist in `SKILL.md`
+(sections A–J) and the traceability matrix in
+`references/software-implementation-playbook.md`, manually works through
+the code against each PDPA section, and fills `review_template.json` by
+hand. Same file, same scripts, same PDF output — just slower.
+
+Worth knowing before relying on this for anything other than Claude Code:
+`SKILL.md` includes guardrails specific to how Claude is instructed to
+behave (e.g. "do not invent statutory deadlines," the mandatory
+express-requirement-vs-recommendation distinction, the first-response
+workflow). Pasting that text into another assistant gives it the same
+*content* to work from, but not a guarantee it follows those instructions
+as reliably — treat its output with the same scrutiny you'd give any
+one-off AI-assisted review, and have a human sanity-check the result either
+way.
+
+---
+
 ## Report template (`scripts/review_template.json`)
 
 This is the input Claude fills in before rendering. Copy it to `review.json`
