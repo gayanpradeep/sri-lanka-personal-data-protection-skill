@@ -1,0 +1,132 @@
+{
+  "system_name": "REPLACE: e.g. HR Employee Records Module",
+  "reviewed_by": "REPLACE: e.g. Claude Code (sri-lanka-personal-data-protection skill) with <developer name>",
+  "review_date": "REPLACE: YYYY-MM-DD",
+  "scope": "REPLACE: one or two sentences on what was reviewed (repo path, modules, exclusions)",
+  "open_legal_questions": [
+    "REPLACE or remove: e.g. Confirm applicable Gazette Order(s) for commencement of sections reviewed.",
+    "REPLACE or remove: e.g. Confirm current Authority breach-notification rules before implementing a fixed deadline."
+  ],
+  "criteria": [
+    {
+      "section": "Section 5 / Schedule I",
+      "title": "Lawful basis for processing",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "medium"
+    },
+    {
+      "section": "Sections 6-7",
+      "title": "Purpose specification and data minimisation",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "medium"
+    },
+    {
+      "section": "Sections 8-9",
+      "title": "Accuracy and retention limitation",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "medium"
+    },
+    {
+      "section": "Section 10",
+      "title": "Integrity and confidentiality (security controls)",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "high"
+    },
+    {
+      "section": "Section 11 / Schedule V",
+      "title": "Transparency / privacy notice",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "medium"
+    },
+    {
+      "section": "Section 12(1)",
+      "title": "Data Protection Management Programme",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "low"
+    },
+    {
+      "section": "Sections 13-19",
+      "title": "Data subject rights workflow (access, rectify, erase, object, automated-decision review, appeal)",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "high"
+    },
+    {
+      "section": "Sections 20-22",
+      "title": "DPO designation and controller/processor obligations",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "medium"
+    },
+    {
+      "section": "Section 23",
+      "title": "Personal data breach handling",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "high"
+    },
+    {
+      "section": "Sections 24-25",
+      "title": "DPIA and risk mitigation for high-risk processing",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "medium"
+    },
+    {
+      "section": "Amended Section 26",
+      "title": "Cross-border data flows",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "medium"
+    },
+    {
+      "section": "Section 27",
+      "title": "Solicited messages / marketing opt-out",
+      "requirement_type": "statutory",
+      "status": "not_assessed",
+      "evidence": "",
+      "gap": "",
+      "recommendation": "",
+      "severity": "low"
+    }
+  ]
+}

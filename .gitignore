@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/*-compliance-report.pdf
+scan_findings.json
+review.json
+.venv/
