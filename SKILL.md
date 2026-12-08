@@ -13,11 +13,10 @@ This skill supports system analysis, requirements, architecture, database design
 
 ## Mandatory source and legal-accuracy rules
 
-1. Treat the two bundled Acts in `references/source-legislation/` as the primary legal sources for this skill.
-2. Read `references/act-2022-and-amendment-2025-guide.md` for the consolidated topic guide and `references/software-implementation-playbook.md` for engineering patterns.
+1. Treat `references/act-2022-and-amendment-2025-guide.md` as the consolidated topic guide (distilled from the Personal Data Protection Act, No. 9 of 2022 and the Personal Data Protection (Amendment) Act, No. 22 of 2025) and `references/software-implementation-playbook.md` for engineering patterns. This repo does not bundle the original Act PDFs; where exact statutory wording matters (a precise clause, a disputed interpretation, a legal-status conclusion), say that the full text should be checked against the official Act/Amendment Act rather than inferring it from the guide alone.
 3. Do not invent statutory duties, deadlines, exceptions, thresholds, penalties, prescribed forms, or commencement dates.
 4. Distinguish clearly between:
-   - **Express statutory requirement**: directly stated in the uploaded Acts.
+   - **Express statutory requirement**: directly stated in the Act, No. 9 of 2022 or the Amendment Act, No. 22 of 2025.
    - **Engineering recommendation**: a practical control suggested to help meet or evidence a requirement; do not present it as wording from the Act.
    - **Unverified/current legal detail**: a matter requiring current Gazette Orders, regulations, Authority rules, directives, guidelines, or legal review.
 5. The 2025 Amendment changes section 1 commencement arrangements. Never assume that every provision commenced on the same date. Before giving a current legal-status conclusion, verify the applicable Gazette Order(s) and later instruments. If current verification is unavailable, say so.

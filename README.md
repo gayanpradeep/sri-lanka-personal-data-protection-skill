@@ -15,10 +15,11 @@ projects, in any AI coding tool that supports the Agent Skills format
   data subject rights, security, breach, DPIA, cross-border transfers,
   marketing), and the PDF compliance-report workflow.
 - `references/`
-  - `source-legislation/` — the two source Acts (principal Act + 2025
-    Amendment) in English, bundled as the primary legal source.
   - `act-2022-and-amendment-2025-guide.md` — consolidated, section-by-section
-    working guide.
+    working guide distilled from the Act, No. 9 of 2022 and the Amendment
+    Act, No. 22 of 2025. The original Act PDFs are not bundled in this
+    repo; check the official text directly when exact statutory wording
+    matters.
   - `software-implementation-playbook.md` — concrete data model, UI, API,
     and test-plan patterns, plus a traceability matrix template.
   - `example-prompts.md` — sample prompts for common tasks.
