@@ -20,6 +20,72 @@ It does two things:
 
 ---
 
+## Quick start: 3 ways to use this
+
+### 1. Without installing anything — straight from the git repo link
+
+Use this for a one-off test, or on a machine where you don't want to
+register anything permanently. Clone it anywhere (not necessarily inside
+your project):
+
+```bash
+git clone https://github.com/gayanpradeep/sri-lanka-personal-data-protection-skill.git
+```
+
+Then, in a Claude Code session opened on your actual project, just tell
+Claude where it is:
+
+> "Read SKILL.md and the files under references/ at
+> C:\path\to\sri-lanka-personal-data-protection-skill, and use it to review
+> this project against Sri Lanka's PDPA."
+
+This works immediately, but only for that conversation — it is not
+registered as a skill, so it won't auto-trigger in future sessions and you
+have to repeat the pointer each time. For permanent, automatic use, see
+option 2.
+
+### 2. If you have Claude Code — install it as a skill
+
+```bash
+git clone https://github.com/gayanpradeep/sri-lanka-personal-data-protection-skill.git
+cd sri-lanka-personal-data-protection-skill/install
+./install-claude-code.sh          # macOS/Linux/Git Bash — user scope, all projects
+```
+```powershell
+.\install-claude-code.ps1          # Windows PowerShell — user scope, all projects
+```
+
+Then start a **new** Claude Code session (it loads skills at session
+start). From then on, just describe PDPA-shaped work (`"review this
+system's data handling"`, `"design a DSR workflow"`, `"generate a PDPA
+compliance report"`) in any project and the skill triggers on its own — no
+need to name or point to it. Re-run the install script after pulling
+updates from this repo to re-sync. Full details: [Installing](#installing).
+
+### 3. Run it from a terminal — no Claude needed to check it works
+
+This tests the mechanical part of the skill (the scan + PDF render) on its
+own, independent of any AI assistant:
+
+```bash
+git clone https://github.com/gayanpradeep/sri-lanka-personal-data-protection-skill.git
+cd sri-lanka-personal-data-protection-skill
+pip install -r scripts/requirements.txt
+
+python scripts/scan_codebase.py /path/to/your/project --out findings.json
+cp scripts/review_template.json review.json   # edit a few status fields by hand
+python scripts/generate_report.py --review review.json --scan findings.json --out report.pdf
+```
+
+Open `report.pdf` — if it has a cover page, a status summary, and a
+criteria table, the pipeline works. (On Windows `cmd.exe`, replace `cp`
+with `copy` and forward slashes still work in Python's arguments.) This
+step alone proves nothing about PDPA judgment quality — that only happens
+once an AI or a human actually fills `review.json` thoughtfully, per
+options 1–2 or the [manual path](#using-this-without-claude-code).
+
+---
+
 ## What's in this repo
 
 ```
